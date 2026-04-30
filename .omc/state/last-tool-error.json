@@ -1,0 +1,7 @@
+{
+  "tool_name": "PowerShell",
+  "tool_input_preview": "{\"command\":\"Get-Command ffmpeg -ErrorAction SilentlyContinue; Get-Command convert -ErrorAction SilentlyContinue; Get-Command heif-convert -ErrorAction SilentlyContinue\",\"description\":\"Check for image ...",
+  "error": "Exit code 1\nCommandType     Name                                               Version    Source                                                                       \r\n-----------     ----                                               -------    ------                                                                       \r\nApplication     convert.exe                                        10.0.26... C:\\WINDOWS\\system32\\convert.exe",
+  "timestamp": "2026-04-30T08:23:50.313Z",
+  "retry_count": 1
+}
