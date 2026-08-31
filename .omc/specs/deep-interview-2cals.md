@@ -1,3 +1,12 @@
+---
+tags:
+  - area/arena
+  - topic/research
+  - type/spec
+  - project/2cals
+aliases:
+  - "deep-interview-2cals"
+---
 # Deep Interview Spec: 2cals — Two-Month Calendar PDF Generator
 
 ## Metadata

@@ -88,6 +88,12 @@ export default function MonthBlock({ year, month }) {
           ]
         })}
       </div>
+
+      <div style={styles.memoArea}>
+        {Array.from({ length: 4 }).map((_, i) => (
+          <div key={i} style={styles.memoLine} />
+        ))}
+      </div>
     </div>
   )
 }
@@ -125,5 +131,16 @@ const styles = {
   holidayTag: {
     marginTop: 3, fontSize: 7.5, color: '#EF4444',
     fontWeight: 400, lineHeight: 1.3, opacity: 0.85,
+  },
+  memoArea: {
+    height: 76,
+    marginTop: 8,
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-evenly',
+  },
+  memoLine: {
+    width: '100%',
+    borderTop: '0.75px dashed #E8E8E8',
   },
 }

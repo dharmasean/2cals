@@ -1,3 +1,12 @@
+---
+tags:
+  - area/arena
+  - topic/research
+  - type/note
+  - project/2cals
+aliases:
+  - "today-summary"
+---
 # 2026-04-30 작업 요약: 2cals 캘린더 앱 개발 및 배포
 
 ## 무엇을 만들었나

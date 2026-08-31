@@ -1,3 +1,12 @@
+---
+tags:
+  - area/arena
+  - topic/research
+  - type/note
+  - project/2cals
+aliases:
+  - "review-notes"
+---
 # 복습 노트: Git, Terminal, Vercel 기초
 
 ## 1. Claude Code에서 터미널 명령어 실행하기

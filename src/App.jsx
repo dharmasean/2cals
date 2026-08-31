@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import CalendarPage from './components/CalendarPage.jsx'
 
 const YEARS = [2024, 2025, 2026, 2027, 2028]
@@ -10,7 +10,18 @@ export default function App() {
   const [year, setYear] = useState(now.getFullYear())
   const [month, setMonth] = useState(now.getMonth())
   const [loading, setLoading] = useState(false)
+  const [scale, setScale] = useState(1)
   const pageRef = useRef(null)
+
+  useEffect(() => {
+    const update = () => {
+      const vw = window.innerWidth
+      setScale(vw < 826 ? (vw - 32) / 794 : 1)
+    }
+    update()
+    window.addEventListener('resize', update)
+    return () => window.removeEventListener('resize', update)
+  }, [])
 
   async function handleDownloadPDF() {
     if (!pageRef.current) return
@@ -77,7 +88,14 @@ export default function App() {
       </div>
 
       {/* Calendar */}
-      <CalendarPage year={year} month={month} pageRef={pageRef} />
+      <div style={{
+        width: 794,
+        transformOrigin: 'top center',
+        transform: `scale(${scale})`,
+        marginBottom: (scale - 1) * 1123,
+      }}>
+        <CalendarPage year={year} month={month} pageRef={pageRef} />
+      </div>
     </div>
   )
 }

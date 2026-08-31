@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777968295486,
+  "projectRoot": "C:\\Users\\anton\\tai\\arena\\2cals",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "react",
+        "version": "18.3.1",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "18.3.1",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "6.3.5",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "vite build",
+      "preview": "vite preview"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 1,
+      "lastAccessed": 1777968295454,
+      "keyFiles": [
+        "index.html"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 2,
+      "lastAccessed": 1777968295455,
+      "keyFiles": [
+        "review-notes.md",
+        "today-summary.md"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 3,
+      "lastAccessed": 1777968295464,
+      "keyFiles": [
+        "App.jsx",
+        "index.css",
+        "main.jsx"
+      ]
+    },
+    "dist\\assets": {
+      "path": "dist\\assets",
+      "purpose": "Static assets",
+      "fileCount": 6,
+      "lastAccessed": 1777968295466,
+      "keyFiles": [
+        "html2canvas.esm-QH1iLAAe.js",
+        "index-CEnc9p-J.js",
+        "index-DG64vhNj.css"
+      ]
+    },
+    "src\\components": {
+      "path": "src\\components",
+      "purpose": "UI components",
+      "fileCount": 3,
+      "lastAccessed": 1777968295467,
+      "keyFiles": [
+        "CalendarPage.jsx",
+        "MonthBlock.jsx",
+        "MonthIcon.jsx"
+      ]
+    },
+    "src\\data": {
+      "path": "src\\data",
+      "purpose": "Data files",
+      "fileCount": 1,
+      "lastAccessed": 1777968295467,
+      "keyFiles": [
+        "holidays.js"
+      ]
+    },
+    "src\\utils": {
+      "path": "src\\utils",
+      "purpose": "Utility functions",
+      "fileCount": 1,
+      "lastAccessed": 1777968295468,
+      "keyFiles": [
+        "calendar.js"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src\\data\\holidays.js",
+      "accessCount": 3,
+      "lastAccessed": 1777969382266,
+      "type": "file"
+    },
+    {
+      "path": "src\\components\\MonthBlock.jsx",
+      "accessCount": 2,
+      "lastAccessed": 1777968945385,
+      "type": "file"
+    },
+    {
+      "path": "src\\App.jsx",
+      "accessCount": 2,
+      "lastAccessed": 1777969170569,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1777968446681,
+      "type": "directory"
+    },
+    {
+      "path": "src\\components\\CalendarPage.jsx",
+      "accessCount": 1,
+      "lastAccessed": 1777968453540,
+      "type": "file"
+    },
+    {
+      "path": "src\\utils\\calendar.js",
+      "accessCount": 1,
+      "lastAccessed": 1777968454347,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 1,
+      "lastAccessed": 1777968454653,
+      "type": "file"
+    },
+    {
+      "path": "src\\components\\MonthIcon.jsx",
+      "accessCount": 1,
+      "lastAccessed": 1777968472442,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
